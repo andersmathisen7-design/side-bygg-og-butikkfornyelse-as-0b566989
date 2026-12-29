@@ -7,7 +7,8 @@
 
 ## Tjenester
 
-- Snekkerarbeid for bygg og butikk: Snekkerarbeid i Oslo, i bygg og i butikklokaler som skal fornyes.
+- Snekkerarbeid i bygg: Snekkerarbeid i bygg i Oslo. Fortell oss hva som skal gjøres, så ser vi på jobben.
+- Fornyelse av butikklokaler: Snekkerarbeid i butikklokaler som skal fornyes.
 
 ## Om nettsiden
 

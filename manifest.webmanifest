@@ -1,0 +1,25 @@
+{
+  "name": "Bygg og Butikkfornyelse AS",
+  "short_name": "Bygg og",
+  "description": "Bygg og Butikkfornyelse AS er en snekkerbedrift i Oslo. Fortell oss hva du trenger hjelp med, så ser vi på jobben.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2a2724",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
